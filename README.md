@@ -4,7 +4,7 @@ Paper: Control Framework Integrating Fall Prediction and Disturbance Detection f
 
 Dataset: https://huggingface.co/datasets/QWEASDZXC723/g1-fall-trajectories
 
-## Demo Videos
+## Videos
 
 https://github.com/user-attachments/assets/afdd68a3-525b-4a3d-a93b-b3eff149e006
 
