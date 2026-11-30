@@ -4,11 +4,9 @@
 
 **Dataset:** [G1 Fall Trajectories](https://huggingface.co/datasets/QWEASDZXC723/g1-fall-trajectories)
 
-## Real-world Experiments
+## Code Availability
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9ee53186-09f7-4503-9205-5f3058d29454" width="100%" alt="Real-world Experiments">
-</p>
+The source code will be released soon.
 
 ## Demo Videos
 
