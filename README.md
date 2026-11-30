@@ -7,7 +7,8 @@ and Disturbance Detection for Humanoid Balance Recovery
 
 ## Real-world Experiments
 
-![Real-world Experiments](图片链接)
+![Real-world Experiments](https://github.com/user-attachments/assets/1db8e05d-3462-44ca-9359-879c550af060)
+
 
 ## Demo Videos
 
