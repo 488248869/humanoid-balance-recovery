@@ -1,3 +1,4 @@
+[g1_real_world_figure.pdf](https://github.com/user-attachments/files/35592491/g1_real_world_figure.pdf)
 # humanoid-balance-recovery
 
 Paper: Control Framework Integrating Fall Prediction and Disturbance Detection for Humanoid Balance Recovery
