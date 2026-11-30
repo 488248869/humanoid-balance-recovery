@@ -20,8 +20,10 @@ https://github.com/user-attachments/assets/396ba607-0df6-470f-9e2b-25d4b01ba769
 
 ### Simulation: Gradual Disturbances
 
-https://github.com/user-attachments/assets/8c3be899-d453-4196-8011-51c9b56dbd1b
+https://github.com/user-attachments/assets/40ca4f2a-243b-4f1e-8b5a-8db37f8c87cc
 
 ### Simulation: Abrupt Disturbances
 
-https://github.com/user-attachments/assets/7bb8a1b5-37d1-4f50-8aa7-6a03e801210b
+https://github.com/user-attachments/assets/87dcc4ca-0e26-45f3-a904-be1eab68db1e
+
+
